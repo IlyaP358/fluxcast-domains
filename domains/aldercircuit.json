@@ -1,0 +1,16 @@
+{
+  "owner": {
+    "username": "tom2126-512515125fa",
+    "email": "fluxcast@mltt.loc.cc"
+  },
+  "records": {
+    "MX": [
+      { "target": "mx1.forwardemail.net", "priority": 0 },
+      { "target": "mx2.forwardemail.net", "priority": 0 }
+    ],
+    "TXT": [
+      "forward-email=1179229492@qq.com",
+      "v=spf1 a include:spf.forwardemail.net -all"
+    ]
+  }
+}
