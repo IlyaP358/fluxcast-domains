@@ -1,0 +1,11 @@
+{
+    "owner": {
+        "username": "Jemo121"
+    },
+    "records": {
+        "MX": [
+            { "target": ".", "priority": 0 }
+        ],
+        "TXT": "v=spf1 ~all"
+    }
+}
