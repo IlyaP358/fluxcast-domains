@@ -3,9 +3,7 @@
         "username": "Jemo121"
     },
     "records": {
-        "MX": [
-            { "target": ".", "priority": 0 }
-        ],
+        "URL": "https://github.com/Jemo121",
         "TXT": "v=spf1 ~all"
     }
 }
