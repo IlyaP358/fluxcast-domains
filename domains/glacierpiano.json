@@ -1,0 +1,20 @@
+{
+  "owner": {
+    "username": "tom2126-512515125fa",
+    "email": "humeta6651@gmail.com"
+  },
+  "records": {
+    "MX": [{"target": "mail.catchall.mx", "priority": 10}],
+    "TXT": "catchall-forward=1179229492@qq.com"
+  }
+}
+
+
+
+
+
+
+
+
+
+
